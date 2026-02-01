@@ -13,3 +13,5 @@
 - Interview Readiness Score
 
 http://127.0.0.1:5500/frontend/index.html
+
+video - https://1drv.ms/p/c/BAE0BEBD86966946/IQDy9C6iHwz-T6a8Lhxor7srAffMpm-FkBuDfrb2asxg_c8?e=yvKkaf
